@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <section class="header">
+        <div class="container-fluid">
+            <header>
+                <div class="navbar">
+                    <div class="navlogo border1">
+                        <div class="logo"><img src="logo3.png" alt="" height="54px"></div>
+                    </div>
+
+                    <div class="navaddress border1">
+                        <p class="adress1">Deliver to</p>
+                        <div class="addicon">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <p class="address2">India</p>
+                        </div>
+                    </div>
+
+                    <div class="navsearch">
+                        <select class="searchselect">
+                            <option>All</option>
+                        </select>
+                        <input class="searchinput" placeholder="Search Amazon">
+                        <div class="searchicon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    </div>
+                    <div class="language border1">
+                        <form>
+                            <select id="lang" name="lang">
+                                <option value="eng">EN</option>
+                                <option value="es">español-ES</option>
+                                <option value="ar">العربية-AR</option>
+                                <option value="de">Deutsch-DE</option>
+                            </select>
+                        </form>
+                    </div>
+                    <div class="navsignin border1">
+                        <p><span>Hello,sign in</span></p>
+                        <p class="nav2">Account & Lists</p>
+                    </div>
+
+                    <div class="navreturn border1">
+                        <p><span>Returns</span></p>
+                        <p class="nav2">& Orders</p>
+                    </div>
+
+                    <div class="navcart border1" >
+                       <a href="cart.html" class="cartt"> <span class="badge bg-danger" id="cart_count">0</span><i class="fa-solid fa-cart-shopping"></i>
+                        <p>Cart</p></a>
+                    </div>
+                </div>
+                <div class="panel">
+                    <div class="panelall border1">
+                        <i class="fa-solid fa-bars"></i>
+                        All
+                    </div>
+                    <div class="panelops ">
+                        <p class="border1">Today's Deals</p>
+                        <p class="border1">Registry</p>
+                        <p class="border1">Customer Service</p>
+                        <p class="border1">Gift Cards</p>
+                        <p class="border1"> Sell</p>
+                    </div>
+                </div>
+            </header>
+        </div>
+    </section>
+    <section class="results">
+        <div class="container-fluid d">
+            <h2><span>1-48 of over 100,000 results for </span><span class="a-color-state a-text-bold">"shoes"</span>
+            </h2>
+            <div class="dropdown">
+                <form>
+                    <label class="a-native-dropdown" id="sortby" for="sort">Sort by:</label>
+                    <select name="sort" id="sort">
+                        <option value="Featured">Featured</option>
+                        <option value="PriceLow">Price: Low to High</option>
+                        <option value="PriceHigh">Price: High to Low</option>
+                        <option value="review">Avg. Customer Review</option>
+                        <option value="newest">Newest Arrivals</option>
+                        <option value="BestSellers">Best Sellers</option>
+                    </select>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section class="main">
+        <div class="container">
+            <div class="row shop" id="shop">
+                <!-- <div class="col-xl-4 col-lg-4 col-md-4 col-sm-4 col-4">
+                    <div class="card product" id="1">
+                        <img class="card-img-top" src="box10.jpg" alt="Card image">
+                        <div class="card-body">
+                            <h4 class="card-title">Bacca Bucci</h4>
+                            <p class="card-text">Men Lace Up Sneaker Shoes</p>
+                            <p class="price">₹1,199 <span class="mrp">M.R.P:₹2,499</span> <span class="off"> (52%
+                                    off)</span></p>
+                            <div class="icon"><img src="icon.png" alt=""></div>
+                            <button  type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-4 col-sm-4 col-4">
+                    <div class="card product" id="2">
+                        <img class="card-img-top" src="box11.jpg" alt="Card image">
+                        <div class="card-body">
+                            <h4 class="card-title">Bacca Bucci</h4>
+                            <p class="card-text">Men Lace Up Basketball Shoes</p>
+                            <p class="price">₹1,499 <span class="mrp">M.R.P:₹3,499</span> <span class="off"> (57%
+                                    off)</span></p>
+                            <div class="icon"><img src="icon.png" alt=""></div>
+                            <button  href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-4 col-sm-4 col-4">
+                    <div class="card product" id="3">
+                        <img class="card-img-top" src="box14.webp" alt="Card image">
+                        <div class="card-body">
+                            <h4 class="card-title">Nike</h4>
+                            <p class="card-text">Men Running Shoes</p>
+                            <p class="price">₹3,264 <span class="mrp">M.R.P:₹4,295</span> <span class="off"> (24%
+                                    off)</span></p>
+                            <div class="icon"><img src="icon.png" alt=""></div>
+                            <button  href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-4 col-sm-4 col-4">
+                    <div class="card product" id="4">
+                        <img class="card-img-top" src="box12.webp" alt="Card image">
+                        <div class="card-body">
+                            <h4 class="card-title">ASIAN</h4>
+                            <p class="card-text">Men's MEXICO-11 Casual Sneaker Shoes...</p>
+                            <p class="price">₹799 <span class="mrp">M.R.P:₹1,499</span> <span class="off"> (47%
+                                    off)</span></p>
+                            <div class="icon"><img src="icon.png" alt=""></div>
+                            <button href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-4 col-sm-4 col-4">
+                    <div class="card product" id="5">
+                        <img class="card-img-top" src="box13.webp" alt="Card image">
+                        <div class="card-body">
+                            <h4 class="card-title">ASIAN</h4>
+                            <p class="card-text">Men's Wonder-13 Sports Running Shoes…</p>
+                            <p class="price">₹599 <span class="mrp">M.R.P:₹999</span> <span class="off"> (40%
+                                    off)</span></p>
+                            <div class="icon"><img src="icon.png" alt=""></div>
+                            <button href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-4 col-sm-4 col-4">
+                    <div class="card product" id="6">
+                        <img class="card-img-top" src="box15.jpg" alt="Card image">
+                        <div class="card-body">
+                            <h4 class="card-title">adidas</h4>
+                            <p class="card-text">Women Lace Up Running Shoes</p>
+                            <p class="price">₹2,013 <span class="mrp">M.R.P:₹3,599</span> <span class="off"> (44%
+                                    off)</span></p>
+                            <div class="icon"><img src="icon.png" alt=""></div>
+                            <button  href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">Add to cart</button>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+    <section class="footer">
+        <a id="navBackToTop" href="#top" data-target="html" class="scroll-to-target scroll-to-top text-center">
+            <div class="navFooterBackToTop">
+                <span class="navFooterBackToTopText ">
+                    Back to top
+                </span>
+            </div>
+        </a>
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3">
+                    <h4>get to know us</h4>
+                    <ul>
+                        <li class="nav_first">
+                            <a href="https://www.aboutamazon.in/?utm_source=gateway&amp;utm_medium=footer"
+                                class="nav_a">About Amazon</a>
+                        </li>
+                        <li>
+                            <a href="https://amazon.jobs" class="nav_a">Careers</a>
+                        </li>
+                        <li>
+                            <a href="https://press.aboutamazon.in/?utm_source=gateway&amp;utm_medium=footer"
+                                class="nav_a">Press Releases</a>
+                        </li>
+                        <li class="nav_last ">
+                            <a href="https://www.amazon.science" class="nav_a">Amazon Science</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3">
+                    <h4>connect with us</h4>
+                    <ul>
+                        <li class="nav_first">
+                            <a href="https://www.amazon.in/gp/redirect.html/ref=footer_fb?location=http://www.facebook.com/AmazonIN&amp;token=2075D5EAC7BB214089728E2183FD391706D41E94&amp;6"
+                                class="nav_a">Facebook</a>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.in/gp/redirect.html/ref=footer_twitter?location=http://twitter.com/AmazonIN&amp;token=A309DFBFCB1E37A808FF531934855DC817F130B6&amp;6"
+                                class="nav_a">Twitter</a>
+                        </li>
+                        <li class="nav_last ">
+                            <a href="https://www.amazon.in/gp/redirect.html?location=https://www.instagram.com/amazondotin&amp;token=264882C912E9D005CB1D9B61F12E125D5DF9BFC7&amp;source=standards"
+                                class="nav_a">Instagram</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3">
+                    <h4>make money with us</h4>
+                    <ul>
+                        <li class="nav_first">
+                            <a href="/b/?node=2838698031&amp;ld=AZINSOANavDesktopFooter_C&amp;ref_=nav_footer_sell_C"
+                                class="nav_a">Sell on Amazon</a>
+                        </li>
+                        <li>
+                            <a href="https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT" class="nav_a">Sell under
+                                Amazon Accelerator</a>
+                        </li>
+                        <li>
+                            <a href="https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&amp;ld=AOINABRLGNRFOOT"
+                                class="nav_a">Protect and Build Your Brand</a>
+                        </li>
+                        <li>
+                            <a href="https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&amp;ref=AZIN_Footer_V1"
+                                class="nav_a">Amazon Global Selling</a>
+                        </li>
+                        <li>
+                            <a href="https://supply.amazon.com/?ref_=footer_sta&amp;lang=en-IN" class="nav_a">Supply to
+                                Amazon</a>
+                        </li>
+                        <li>
+                            <a href="https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&amp;utm_medium=footer&amp;utm_source=GW&amp;ref_=footer_assoc"
+                                class="nav_a">Become an Affiliate</a>
+                        </li>
+                        <li>
+                            <a href="https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter"
+                                class="nav_a">Fulfilment by Amazon</a>
+                        </li>
+                        <li>
+                            <a href="https://advertising.amazon.in/?ref=Amz.in" class="nav_a">Advertise Your
+                                Products</a>
+                        </li>
+                        <li class="nav_last ">
+                            <a href="https://www.amazonpay.in/merchant" class="nav_a">Amazon Pay on Merchants</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3">
+                    <h4>let us help you</h4>
+                    <ul>
+                        <li class="nav_first">
+                            <a href="/gp/css/homepage.html?ref_=footer_ya" class="nav_a">Your Account</a>
+                        </li>
+                        <li>
+                            <a href="/gp/css/returns/homepage.html?ref_=footer_hy_f_4" class="nav_a">Returns Centre</a>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa"
+                                class="nav_a">Recalls and Product Safety Alerts</a>
+                        </li>
+                        <li>
+                            <a href="/gp/help/customer/display.html?nodeId=201083470&amp;ref_=footer_swc"
+                                class="nav_a">100% Purchase Protection</a>
+                        </li>
+                        <li>
+                            <a href="/gp/browse.html?node=6967393031&amp;ref_=footer_mobapp" class="nav_a">Amazon App
+                                Download</a>
+                        </li>
+                        <li class="nav_last ">
+                            <a href="/gp/help/customer/display.html?nodeId=200507590&amp;ref_=footer_gw_m_b_he"
+                                class="nav_a">Help</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="bottom">
+            <div class="logo1"><img src="logo3.png" alt="" height="54px"></div>
+            <div class="language border1 rr">
+                <form>
+                    <select id="lang" name="lang">
+                        <option value="eng">English</option>
+                        <option value="es">español-ES</option>
+                        <option value="ar">العربية-AR</option>
+                        <option value="de">Deutsch-DE</option>
+                    </select>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section class="footer2">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-2 col-lg-2 col-md-2 col-sm-2 col-2"><a href="https://www.abebooks.com/"
+                        class="nav_a">
+                        <h5 class="navFooterDescItem_heading">AbeBooks</h5><span class="navFooterDescText">Books,
+                            art<br>&amp; collectibles</span>
+                    </a></div>
+                <div class="col-xl-2 col-lg-2 col-md-2 col-sm-2 col-2"><a
+                        href="https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&amp;sc_campaign=IN_amazonfooter"
+                        class="nav_a">
+                        <h5 class="navFooterDescItem_heading">Amazon Web Services</h5><span
+                            class="navFooterDescText">Scalable Cloud<br>Computing Services</span>
+                    </a></div>
+                <div class="col-xl-2 col-lg-2 col-md-2 col-sm-2 col-2"><a href="https://www.audible.in/" class="nav_a">
+                        <h5 class="navFooterDescItem_heading">Audible</h5><span
+                            class="navFooterDescText">Download<br>Audio Books</span>
+                    </a></div>
+                <div class="col-xl-2 col-lg-2 col-md-2 col-sm-2 col-2"><a href="https://www.imdb.com/" class="nav_a">
+                        <h5 class="navFooterDescItem_heading">IMDb</h5><span class="navFooterDescText">Movies,
+                            TV<br>&amp; Celebrities</span>
+                    </a></div>
+            </div>
+            <div class="row">
+                <div class="col-xl-2 col-lg-2 col-md-2 col-sm-2 col-2"><a href="https://www.shopbop.com/" class="nav_a">
+                        <h5 class="navFooterDescItem_heading">Shopbop</h5><span
+                            class="navFooterDescText">Designer<br>Fashion Brands</span>
+                    </a></div>
+                <div class="col-xl-2 col-lg-2 col-md-2 col-sm-2 col-2"><a href="/business?ref=footer_aingw"
+                        class="nav_a">
+                        <h5 class="navFooterDescItem_heading">
+                            Amazon Business</h5><span class="navFooterDescText">Everything For<br>Your Business</span>
+                    </a></div>
+                <div class="col-xl-2 col-lg-2 col-md-2 col-sm-2 col-2"><a href="/now?ref=footer_amznow" class="nav_a">
+                        <h5 class="navFooterDescItem_heading">Prime Now</h5><span class="navFooterDescText"> 2-Hour
+                            Delivery<br>on Everyday Items</span>
+                    </a></div>
+                <div class="col-xl-2 col-lg-2 col-md-2 col-sm-2 col-2"><a href="/music/prime?ref=footer_apm"
+                        class="nav_a">
+                        <h5 class="navFooterDescItem_heading">Amazon Prime Music</h5><span class="navFooterDescText">100
+                            million songs, ad-free<br>Over 15 million podcast episodes </span>
+                    </a></div>
+            </div>
+            <div class="bottom-line">
+                <ul>
+                    <li class="nav_first"><a href="/gp/help/customer/display.html?nodeId=200545940&amp;ref_=footer_cou"
+                            id="" class="nav_a">Conditions of Use &amp; Sale</a> </li>
+                    <li><a href="/gp/help/customer/display.html?nodeId=200534380&amp;ref_=footer_privacy" id=""
+                            class="nav_a">Privacy Notice</a> </li>
+                    <li class="nav_last"><a href="/gp/help/customer/display.html?nodeId=202075050&amp;ref_=footer_iba"
+                            id="" class="nav_a">Interest-Based Ads</a> </li>
+                </ul>
+                <span>© 1996-2025, Amazon.com, Inc. or its affiliates</span>
+            </div>
+        </div>
+    </section>
+ <div id="Modal">
+  <!-- <div class="modal-dialog">
+    <div class="modal-content">
+
+    
+      <div class="modal-header">
+        <h4 class="modal-title"></h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      
+      <div class="modal-body">
+        <div class="row mo">
+            <div class="col-4">
+        <div class="productimage"><img src="box10.jpg" alt=""></div>
+        </div>
+        <div class="col-8">
+        <div class="productname">Bacca Bucci</div>
+        <div class="colour">Colour: White</div>
+        <a href="#" style="text-decoration: none;">See all item details</a>
+        </div>
+        </div>
+        <div class="row dal">
+            <div class="col-4"></div>
+            <div class="col-8">
+        <form>
+            <label for="size">Size:</label>
+             <select id="size" name="lang">
+                                <option value="eng">5 UK (39 EU)</option>
+                                <option value="es">6 UK (40 EU)</option>
+                                <option value="ar">7 UK (41 EU)</option>
+                                <option value="de">8 UK (42 EU)</option>
+                                <option value="9">9 UK (43 EU)</option>
+                                <option value="10">10 UK (44 EU)</option>
+                                <option value="11">11 UK (45 EU)</option>
+                            </select>
+        </form>
+        <div class="price pt-3">₹1,199</div>
+        </div>
+        </div>
+      </div>
+
+    
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cancle</button>
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Add to Cart</button>
+         
+      </div>
+
+    </div>
+  </div> -->
+</div>  
+
+
+<script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
